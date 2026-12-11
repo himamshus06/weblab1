@@ -17,7 +17,11 @@ $(document).ready(function () {
   
     // Toggle skill category filter bar on Resume page
     $("#toggle-highlights").on("click", function () {
-      $("#skill-filter-bar").slideToggle(200);
+      const isExpanded = $(this).attr("aria-expanded") === "true";
+      $("#skill-filter-bar").stop(true, true).slideToggle(200);
+      $(this)
+        .attr("aria-expanded", String(!isExpanded))
+        .text(isExpanded ? "Show Skill Filters" : "Hide Skill Filters");
     });
   
     // Filter skills by category
@@ -26,12 +30,10 @@ $(document).ready(function () {
       $(".chip").removeClass("active");
       $(this).addClass("active");
   
-      if (category === "all") {
-        $("#skill-list li").fadeIn(150);
-      } else {
-        $("#skill-list li").hide();
-        $(`#skill-list li[data-cat="${category}"]`).fadeIn(150);
-      }
+      $("#skill-list li").each(function () {
+        const matches = category === "all" || $(this).data("cat") === category;
+        $(this).stop(true, true)[matches ? "fadeIn" : "fadeOut"](150);
+      });
     });
   
     // Print handler
