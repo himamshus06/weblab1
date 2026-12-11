@@ -38,4 +38,4 @@ $(document).ready(function () {
     $("#print-page").on("click", function () {
       window.print();
     });
-  });   
+  });
