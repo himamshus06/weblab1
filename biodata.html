@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio-Data — Himamshu S</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">Himamshu S</a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Toggle Menu">☰</button>
+      <nav id="main-nav" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html" class="active">Bio-Data</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc-sheet">
+    <div class="doc-top">
+      <div>
+        <h1>Personal Bio-Data</h1>
+        <p class="role">Formal Profile &amp; Demographic Information</p>
+      </div>
+      <div class="actions no-print">
+        <button id="print-page" class="btn btn-primary">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <section class="doc-section">
+      <h2>Personal Details</h2>
+      <table class="data-table biodata-table">
+        <tbody>
+          <tr>
+            <th>Full Name</th>
+            <td>Himamshu S</td>
+          </tr>
+          <tr>
+            <th>Date of Birth</th>
+            <td>30 May 2006</td>
+          </tr>
+          <tr>
+            <th>Gender</th>
+            <td>Male</td>
+          </tr>
+          <tr>
+            <th>Nationality</th>
+            <td>Indian</td>
+          </tr>
+          <tr>
+            <th>Languages Known</th>
+            <td>English, Kannada, Hindi</td>
+          </tr>
+          <tr>
+            <th>Current Address</th>
+            <td>Mangaluru, Dakshina Kannada, Karnataka, India</td>
+          </tr>
+          <tr>
+            <th>Email ID</th>
+            <td>himamshu@example.com</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="doc-section">
+      <h2>Family &amp; Interests</h2>
+      <table class="data-table biodata-table">
+        <tbody>
+          <tr>
+            <th>Father's Name</th>
+            <td>Shivakumara M</td>
+          </tr>
+          <tr>
+            <th>Mother's Name</th>
+            <td>Amma</td>
+          </tr>
+          <tr>
+            <th>Hobbies &amp; Interests</th>
+            <td>Software building, open-source tools, fitness, music, and travel</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="doc-section declaration">
+      <h2>Declaration</h2>
+      <p>
+        I hereby declare that the information provided above is true and accurate to the best of my
+        knowledge.
+      </p>
+      <p class="sign-line"><strong>Place:</strong> Mangaluru &nbsp;|&nbsp; <strong>Signature:</strong> Himamshu S</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <span>© <span id="year"></span> Himamshu S</span>
+      <span id="live-clock"></span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
